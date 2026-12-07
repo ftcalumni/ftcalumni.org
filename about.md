@@ -4,7 +4,9 @@ title: About
 permalink: /about/
 ---
 
-The mission of the FTC Alumni Association is to promote both social and professional interaction among members. We were founded in 2026 and are not officially affiliated with the Federal Trade Commission.
+The FTC Alumni Association is a free, independent network for former FTC employees founded in 2026 with the goal of promoting social and professional interaction among former staff of the Federal Trade Commission. We are not officially affiliated with the Federal Trade Commission.
+
+Please [contact the association](mailto:info@ftcalumni.org) if you have ideas for events, speakers, networking opportunities, substantive programs, or other activities. We’d love to hear from you and would appreciate your help.
 
 ## Contacts
 
@@ -16,5 +18,3 @@ The mission of the FTC Alumni Association is to promote both social and professi
 * [**Matthew Thomas**](https://www.matthewthom.as)
 * [**Rebecca Unruh**](https://www.wilmerhale.com/en/people/rebecca-unruh)
 {: .star-list }
-
-Interested in helping out, [let us know](mailto:info@ftcalumni.org)!
