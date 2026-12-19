@@ -8,13 +8,27 @@ The FTC Alumni Association is a free, independent network for former FTC employe
 
 Please [contact the association](mailto:info@ftcalumni.org) if you have ideas for events, speakers, networking opportunities, substantive programs, or other activities. We’d love to hear from you and would appreciate your help.
 
+<picture>
+  <source srcset="/assets/img/ftc-hq-blueprint.avif" type="image/avif">
+  <img src="/assets/img/ftc-hq-blueprint.jpg" alt="FTC Headquarters Blueprint" class="mt-2 col-12">
+</picture>
+
 ## Contacts
 
-* [**Emily Blackburn**](https://www.kslaw.com/people/emily-blackburn)
-* [**Alicia Burns-Wright**](https://www.linkedin.com/in/alicia-burns-wright)
-* [**Mike LeGower**](https://www.nera.com/experts/l/mike-legower.html)
-* [**Nandu Machiraju**](https://www.linkedin.com/in/nmachiraju)
-* [**Ian Meeker**](https://imeeker.com)
-* [**Matthew Thomas**](https://www.matthewthom.as)
-* [**Rebecca Unruh**](https://www.wilmerhale.com/en/people/rebecca-unruh)
-{: .star-list }
+* [Emily Blackburn](https://www.kslaw.com/people/emily-blackburn)
+* [Alicia Burns-Wright](https://www.linkedin.com/in/alicia-burns-wright)
+* [Mike LeGower](https://www.nera.com/experts/l/mike-legower.html)
+* [Nandu Machiraju](https://www.linkedin.com/in/nmachiraju)
+* [Ian Meeker](https://imeeker.com)
+* [Matthew Thomas](https://www.matthewthom.as)
+* [Rebecca Unruh](https://www.wilmerhale.com/en/people/rebecca-unruh)
+
+## Other Alumni Organizations
+
+Many other federal agencies have their own alumni networks. Since many FTC staff  come from or move to other agencies during their careers, we likely have members in common with the following organizations:
+
+* [CFPB Alumni Association](https://www.cfpb-alumni.org)
+* [Justice Connection (DOJ)](https://www.justiceconnection.org)
+* [Association of SEC Alumni](https://www.secalumni.org)
+* [FDA Alumni Association](https://www.fdaaa.org)
+* [OCC Alumni Association](https://occalumni.org)
