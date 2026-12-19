@@ -7,6 +7,7 @@ h4,
 h5,
 h6 {
   font-family: $title-font-family;
+  font-size-adjust: 0.5;
 }
 
 @media (min-width: $breakpoint-lg) {

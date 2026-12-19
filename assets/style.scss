@@ -5,8 +5,9 @@
 
 // Import partials from `sass_dir` and set theme here
 @use "athena-theme" with (
-  $title-font-family: ("Lora", serif),
-  $body-font-family: ("Inter", sans-serif),
+  $h0-desktop: 84px,
+  $title-font-family: (Lora, Cambria, serif),
+  $body-font-family: (Inter, Arial, sans-serif),
   $spacer: 10px,
   $burgundy: #B54545,
   $navy: #24416B,
