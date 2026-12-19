@@ -8,40 +8,44 @@ $field-border-colour: #CED4DA !default;
 
 
 .ftcalumni-eo-wrapper {
-    max-width: 520px;
-    margin: 0 auto;
+  max-width: 520px;
+  margin: 0 auto;
 
-    @media (min-width: 600px) {
-        max-width: 600px;
-        padding: 10px 40px 25px;
-        border: 2px solid currentColor;
+  @media (min-width: 600px) {
+    max-width: 600px;
+    padding: 7px 40px 25px;
+    border: 1px solid rgba($label-colour, .06);
+    box-shadow:
+      0 .125rem .25rem -.0625rem rgba($label-colour, .04),
+      0 .375rem .75rem -.125rem rgba($label-colour, .05),
+      0 .75rem 1.5rem -.25rem rgba($label-colour, .06);
+  }
+
+  [data-form] {
+    .emailoctopus-form {
+      --label-size: #{$label-size} !important;
+      --base-font-size: #{$label-size} !important;
+      --field-colour: #{$field-colour} !important;
+      --label-colour: #{$label-colour} !important;
+      --button-colour: #{$button-colour} !important;
+      --button-text-colour: #{$button-text-colour} !important;
+      --field-border-colour: #{$field-border-colour} !important;
+
+      input:user-invalid {
+        border-color: red;
+      }
+
+      input:user-valid {
+        border-color: green;
+      }
+
+      input[type="submit"] {
+        margin-top: 10px;
+      }
     }
 
-    [data-form] {
-        .emailoctopus-form {
-            --label-size: #{$label-size} !important;
-            --base-font-size: #{$label-size} !important;
-            --field-colour: #{$field-colour} !important;
-            --label-colour: #{$label-colour} !important;
-            --button-colour: #{$button-colour} !important;
-            --button-text-colour: #{$button-text-colour} !important;
-            --field-border-colour: #{$field-border-colour} !important;
-
-            input:user-invalid {
-                border-color: red;
-            }
-
-            input:user-valid {
-                border-color: green;
-            }
-
-            input[type="submit"] {
-                margin-top: 10px;
-            }
-        }
-
-        .mastfoot a {
-            border: none;
-        }
+    .mastfoot a {
+      border: none;
     }
+  }
 }
