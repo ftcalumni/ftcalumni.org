@@ -4,14 +4,14 @@ title: About
 permalink: /about/
 ---
 
+<picture>
+  <source srcset="/assets/img/ftc-hq-blueprint.avif" type="image/avif">
+  <img src="/assets/img/ftc-hq-blueprint.jpg" alt="FTC Headquarters Blueprint" class="mb-2 col-12" width="2996" height="1692">
+</picture>
+
 The FTC Alumni Association is a free, independent network for former FTC employees founded in 2026 with the goal of promoting social and professional interaction among former staff of the Federal Trade Commission. We are not officially affiliated with the Federal Trade Commission.
 
 Please [contact the association](mailto:info@ftcalumni.org) if you have ideas for events, speakers, networking opportunities, substantive programs, or other activities. We’d love to hear from you and would appreciate your help.
-
-<picture>
-  <source srcset="/assets/img/ftc-hq-blueprint.avif" type="image/avif">
-  <img src="/assets/img/ftc-hq-blueprint.jpg" alt="FTC Headquarters Blueprint" class="mt-2 col-12">
-</picture>
 
 ## Contacts
 
