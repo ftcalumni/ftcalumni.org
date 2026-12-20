@@ -16,14 +16,17 @@ $field-border-colour: #CED4DA !default;
     box-shadow:
       0 .0625rem .125rem rgba($label-colour, .04),
       0 .125rem .375rem -.0625rem rgba($label-colour, .05);
-    background-image: url("/assets/img/cream-paper/2x.png");
-    background-image: image-set(
-      url("/assets/img/cream-paper/2x.avif") 1x,
-      url("/assets/img/cream-paper/2x.avif") 2x
-    );
+    background-image:
+      linear-gradient(#fff5f577, #fff5f577),
+      url("/assets/img/cream-paper/1x.png");
+    background-image:
+      linear-gradient(#fff5f577, #fff5f577),
+      image-set(
+        url("/assets/img/cream-paper/1x.png") 1x,
+        url("/assets/img/cream-paper/2x.png") 2x
+      );
     background-position: top;
     background-attachment: local;
-    background-color: #fff9f9;
   }
 
   [data-form] {
