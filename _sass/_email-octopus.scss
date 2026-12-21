@@ -25,10 +25,8 @@ $breakpoint-md: 600px !default;
       url("/assets/img/cream-paper/1x.png");
     background-image:
       linear-gradient(#fff5f577, #fff5f577),
-      image-set(
-        url("/assets/img/cream-paper/1x.png") 1x,
-        url("/assets/img/cream-paper/2x.png") 2x
-      );
+      image-set(url("/assets/img/cream-paper/1x.png") 1x,
+        url("/assets/img/cream-paper/2x.png") 2x);
     background-position: top;
     background-attachment: local;
   }
@@ -56,8 +54,12 @@ $breakpoint-md: 600px !default;
       }
     }
 
-    .mastfoot a {
-      border: none;
+    .mastfoot {
+      filter: grayscale(100%);
+
+      a {
+        border: none;
+      }
     }
   }
 }
