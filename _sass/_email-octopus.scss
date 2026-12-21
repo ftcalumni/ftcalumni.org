@@ -1,4 +1,4 @@
-// Variables
+// Variables from EmailOctopus
 $label-size: 12px !default;
 $field-colour: #FFFFFF !default;
 $label-colour: #212529 !default;
@@ -6,12 +6,16 @@ $button-colour: #6E54D7 !default;
 $button-text-colour: #FFFFFF !default;
 $field-border-colour: #CED4DA !default;
 
+// Variables from athena
+$spacer: 8px !default;
+$breakpoint-md: 600px !default;
+
 .ftcalumni-eo-wrapper {
   max-width: 520px;
   margin: 0 auto;
 
-  @media (min-width: 600px) {
-    max-width: 600px;
+  @media (min-width: $breakpoint-md) {
+    max-width: $breakpoint-md;
     padding: 7px 40px 25px;
     box-shadow:
       0 .0625rem .125rem rgba($label-colour, .04),
@@ -48,7 +52,7 @@ $field-border-colour: #CED4DA !default;
       }
 
       input[type="submit"] {
-        margin-top: 10px;
+        margin-top: $spacer;
       }
     }
 
