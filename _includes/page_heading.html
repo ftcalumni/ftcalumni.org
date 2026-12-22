@@ -1,13 +1,15 @@
 <div class="mb-2 clearfix header-text">
   <h1 class="h0 inline-block py-2 mt-4 header-title">{{ page.h1 | default: page.title | default: site.title }}</h1>
   <div class="clearfix mb-1 py-1">
-    {% if page.description %}
-    <p class="h4 lh-condensed">
-      {{ page.description }}
-      {% if page.url == "/" %}
-      <a href="/#join" class="text-burgundy bold inline-block">Join Now&nbsp;&rarr;</a>
-      {% endif %}
+    {% if page.description and page.url == "/" %}
+    {% assign words = page.description | split: " " %}
+    <p class="h4 lh-condensed mb-0">
+      {{ words | pop | join: " " }}
+      <span class="inline-block mb-1">{{ words | last }}</span>
+      <a href="/#join" class="text-burgundy bold inline-block mb-1">Join Now&nbsp;&rarr;</a>
     </p>
+    {% elsif page.description %}
+    <p class="h4 lh-condensed">{{ page.description }}</p>
     {% elsif page.date %}
     <p class="h4 lh-condensed"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time></p>
     {% endif %}
