@@ -33,6 +33,12 @@ $spacer-2: ($spacer * 2) !default; // 16px
 $spacer-3: ($spacer * 4) !default; // 32px
 $spacer-4: ($spacer * 8) !default; // 64px
 
+// Desktop header spacing
+$header-margin-bottom: $spacer-4 !default;
+$header-text-margin-bottom: $spacer-2 !default;
+$header-title-margin-top: $spacer-4 !default;
+$header-title-padding-y: $spacer-2 !default;
+
 // Color variables
 $black: #2B2826 !default;
 $white: #fff !default;

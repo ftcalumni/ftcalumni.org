@@ -13,7 +13,16 @@ h6 {
 
 @media (min-width: $breakpoint-lg) {
   header {
-    margin-bottom: $spacer-4;
+    margin-bottom: $header-margin-bottom;
+  }
+
+  .header-text {
+    margin-bottom: $header-text-margin-bottom;
+  }
+
+  .header-title {
+    margin-top: $header-title-margin-top;
+    padding-block: $header-title-padding-y;
   }
 }
 
