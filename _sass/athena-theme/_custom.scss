@@ -78,8 +78,21 @@ ul.star-list li::before {
       39% 35%);
 }
 
-/* Smooth scroll */
+/* Make images blend nicely on sepia bg */
+img {
+  mix-blend-mode: multiply;
+}
+
+/* Smooth scroll and stable gutter */
+html {
+  scrollbar-gutter: stable;
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
   html {
     scroll-behavior: smooth;
   }

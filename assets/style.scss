@@ -11,14 +11,15 @@
   $spacer: 10px,
   $burgundy: #B54545,
   $navy: #24416B,
+  $white: #f8f5ee,
 );
 
 @use "email-octopus" with (
   $label-size: 16px,
-  $field-colour: #fff,
+  $field-colour: #fdfdfb,
   $label-colour: #2B2826,
   $button-colour: #B54545,
-  $button-text-colour: #fff,
-  $field-border-colour: #A09992,
+  $button-text-colour: #f8f5ee,
+  $field-border-colour: #c5c2bc,
   $spacer: 10px,
 );

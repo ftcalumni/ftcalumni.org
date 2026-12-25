@@ -1,3 +1,5 @@
+@use "sass:color";
+
 // Font family
 $title-font-family: (Athelas, Palatino, Georgia, serif) !default;
 $body-font-family: $title-font-family !default;
@@ -33,10 +35,10 @@ $spacer-4: ($spacer * 8) !default; // 64px
 
 // Color variables
 $black: #2B2826 !default;
-$gray-dark: #423F38 !default;
-$gray: #A09992 !default;
-$gray-light: #D7D5D1 !default;
 $white: #fff !default;
+$gray-dark: color.mix($black, $white, 90%) !default;
+$gray: color.mix($black, $white, 47.5%) !default;
+$gray-light: color.mix($black, $white, 20%) !default;
 $burgundy: #B54545 !default;
 $navy: #3F5277 !default;
 
