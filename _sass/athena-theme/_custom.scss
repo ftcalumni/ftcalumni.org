@@ -11,11 +11,22 @@ h6 {
   line-height: 1.25;
 }
 
-@media (min-width: $breakpoint-lg) {
-  header {
-    margin-bottom: $header-margin-bottom;
+header nav {
+  ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacer-1;
+    list-style: none;
+    margin-top: $spacer-1;
+    margin-right: $spacer-2;
   }
 
+  a {
+    font-size: $nav-font-size;
+  }
+}
+
+@media (min-width: $breakpoint-lg) {
   .header-text {
     margin-bottom: $header-text-margin-bottom;
   }
@@ -23,6 +34,28 @@ h6 {
   .header-title {
     margin-top: $header-title-margin-top;
     padding-block: $header-title-padding-y;
+  }
+}
+
+@media (min-width: $breakpoint-xl) {
+  header {
+    margin-bottom: $header-margin-bottom;
+
+    nav {
+      position: absolute;
+      top: 0;
+      right: 0;
+
+      ul {
+        display: block;
+        margin-top: $spacer-2;
+        margin-right: $spacer-3;
+      }
+
+      li {
+        text-align: right;
+      }
+    }
   }
 }
 
