@@ -1,5 +1,5 @@
-<div class="mb-2 clearfix header-text">
-  <h1 class="h0 inline-block py-2 mt-2 header-title">{{ page.h1 | default: page.title | default: site.title }}</h1>
+<div class="mt-1 mb-2 clearfix header-text">
+  <h1 class="h0 inline-block py-1 mt-2 header-title">{{ page.h1 | default: page.title | default: site.title }}</h1>
   <div class="clearfix mb-1 py-1">
     {% if page.description and page.url == "/" %}
     {% assign words = page.description | split: " " %}
