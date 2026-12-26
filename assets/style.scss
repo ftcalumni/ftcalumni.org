@@ -5,10 +5,16 @@
 
 // Import partials from `sass_dir` and set theme here
 @use "athena-theme" with (
-  $h0-desktop: 84px,
+  $h0-desktop: clamp(48px, 4.5vw, 84px),
+  $nav-font-size: clamp(14px, 13.25px + 0.25vw, 18px),
   $title-font-family: (Lora, Cambria, serif),
   $body-font-family: (Inter, Arial, sans-serif),
+  $breakpoint-xl: 72em,
   $spacer: 10px,
+  $header-margin-bottom: clamp(0px, -224px + 16vw, 80px),
+  $header-text-margin-bottom: clamp(10px, -18px + 2vw, 20px),
+  $header-title-margin-top: clamp(40px, -120px + 12.8vw, 80px),
+  $header-title-padding-y: clamp(0px, -56px + 4vw, 20px),
   $burgundy: #B54545,
   $navy: #24416B,
   $white: #f8f5ee,
