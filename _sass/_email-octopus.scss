@@ -18,14 +18,14 @@ $breakpoint-md: 600px !default;
     max-width: $breakpoint-md;
     padding: 7px 40px 25px;
     border: 1px solid $field-border-colour;
-    box-shadow:
-      0 .0625rem .125rem rgba($label-colour, .04),
-      0 .125rem .375rem -.0625rem rgba($label-colour, .05);
+    //box-shadow:
+    //  0 .0625rem .125rem rgba($label-colour, .04),
+    //  0 .125rem .375rem -.0625rem rgba($label-colour, .05);
     background-image:
-      linear-gradient(#ffecec38, #ffecec38),
+      linear-gradient(#fffaee4c, #fffaee4c),
       url("/assets/img/cream-paper/1x.png");
     background-image:
-      linear-gradient(#ffecec38, #ffecec38),
+      linear-gradient(#fffaee4c, #fffaee4c),
       image-set(url("/assets/img/cream-paper/1x.png") 1x,
         url("/assets/img/cream-paper/2x.png") 2x);
     background-position: top;
