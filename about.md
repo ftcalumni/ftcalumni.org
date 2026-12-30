@@ -33,8 +33,8 @@ Please [contact the association](mailto:info@ftcalumni.org) if you have ideas fo
 
 Many other federal agencies have their own alumni networks. Since many FTC staff  come from or move to other agencies during their careers, we likely have members in common with the following organizations:
 
-* [CFPB Alumni Association](https://www.cfpb-alumni.org)
-* [Justice Connection (DOJ)](https://www.justiceconnection.org)
+* [**DOJ ATR Alumni Association**](https://www.atralumni.org)
+* [**CFPB Alumni Association**](https://www.cfpb-alumni.org)
 * [Association of SEC Alumni](https://www.secalumni.org)
 * [FDA Alumni Association](https://www.fdaaa.org)
 * [OCC Alumni Association](https://occalumni.org)
